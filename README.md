@@ -1,37 +1,41 @@
+# Hi, I'm Chetan Sahu 👋
 
----
+### AI/ML Engineer | Generative AI | LLMs | Agentic AI
 
-**🚀 About Me:**
+I'm passionate about building intelligent applications using Artificial Intelligence and Machine Learning. I enjoy exploring how LLMs, AI agents, and modern frameworks can solve real-world problems.
 
-I am a passionate and dedicated student with a keen interest in both Web Development and Data Science/Analytics. My diverse skill set spans across various technologies and tools, allowing me to contribute effectively to a wide range of projects.
+- 🤖 Focused on **Generative AI, LLMs, and Agentic AI**
+- 🧠 Building AI applications using **LangChain and LangGraph**
+- 🐍 Working with **Python** for AI/ML development
+- 🔗 Exploring AI agents, tool calling, RAG, and multi-agent systems
+- 🛠️ Building hands-on projects with real-world engineering practices
+- 📚 Continuously learning and experimenting with emerging AI technologies
 
-**📊 Data Science & Analytics Skills:**
+### 💻 Tech Stack
 
-- Languages: Python, R, SQL
-- Databases: MySQL
-- Data Analysis: Pandas, NumPy
-- Data Visualization: Matplotlib, Seaborn
-- Machine Learning: Scikit-Learn, TensorFlow, Keras
-- Deep Learning: Neural Networks, TensorFlow, Keras
-- Natural Language Processing (NLP)
+**Programming & Database**
 
-  
-**👩‍💻 Web Development Skills:**
+- Python
+- SQL
+- PostgreSQL
 
-- Frontend: HTML, CSS, JavaScript, ReactJS, NextJS
-- Backend: Node.js, Express.js, Django (Python), Flask (Python)
-- Full Stack: MERN (MongoDB, Express.js, ReactJS, Node.js)
+**AI/ML & Generative AI**
 
+- LangChain
+- LangGraph
+- LLMs
+- Prompt Engineering
+- RAG
+- AI Agents
+- Tool Calling
 
-**💼 Projects:**
+**Tools & Technologies**
 
-I have successfully completed projects that demonstrate my proficiency in both domains. For web development, I've built responsive and dynamic applications using ReactJS, Next.js, and Node.js. In the realm of data, I've applied my analytical and machine learning skills to extract meaningful insights and develop predictive models.
+- Git & GitHub
+- FastAPI&#x20;
+- Docker&#x20;
 
-**🌐 Connect With Me:**
+### 🤝 Let's Connect
 
-🔗 [GitHub](https://github.com/chetan-sahu-1111)      🔗 [LinkedIn](https://www.linkedin.com/in/chetanssahu/)      🔗 [Portfolio](https://chetan-sahu-1111.github.io/portfolio/)
-
-
----
-
+I'm always interested in connecting with AI/ML engineers, developers, and people passionate about building intelligent systems.
 
